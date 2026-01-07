@@ -1,0 +1,7 @@
+{
+  "name": "Copy of hopNgo",
+  "description": "An AI-powered travel companion offering real-time nearby place discovery, intelligent itinerary planning, instant language translation, and emergency assistance.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
